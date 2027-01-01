@@ -1,5 +1,5 @@
 [tools]
-hugo = "0.172.3"
+hugo = "0.172.4"
 uv = "0.14.0"
 "github:orhun/git-cliff" = "2.14.2"
 
