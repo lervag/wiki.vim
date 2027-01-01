@@ -28,7 +28,7 @@ jobs:
         uses: actions/checkout@v7.0.1
 
       - name: Set up mise
-        uses: jdx/mise-action@v5.6.0
+        uses: jdx/mise-action@v5.6.2
         with:
           # neovim: gen_help_html.lua (bundled vimdoc parser)
           # hugo: landing page
@@ -47,7 +47,7 @@ jobs:
           HUGO_BASEURL: ${{ steps.pages.outputs.base_url }}
         run: web/scripts/build.sh "$PWD/web/public"
 
-      - uses: actions/upload-pages-artifact@v5.0.0
+      - uses: actions/upload-pages-artifact@v5.0.1
         with:
           path: web/public
 
